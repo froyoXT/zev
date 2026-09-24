@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.14"]
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --locked --group dev
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy zev
+      - run: uv run python -m pytest -q
+      # No lockfile churn: pip-audit runs ephemerally against the synced env.
+      - run: uv run --with pip-audit pip-audit

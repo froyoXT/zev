@@ -1,0 +1,105 @@
+zev -- Personal Use License
+
+Copyright (c) 2026 Akash Upadhyay. All rights reserved.
+
+1. DEFINITIONS
+
+"Software" means zev: its source code, compiled forms, documentation, build scripts,
+MCP server, helper scripts, and every other file in this repository, including
+any part, copy, or modified form of any of them.
+
+"Licensor" means Akash Upadhyay.
+
+"You" means the single natural person who obtains the Software and accepts this license.
+
+"Entity" means any corporation, company, partnership, limited liability company, trust,
+association, cooperative, government body, non-profit organisation, or any other legal
+person or organisation of any kind, and any of its affiliates.
+
+2. GRANT
+
+Subject to your continued compliance with this license, the Licensor grants you a
+personal, non-exclusive, non-transferable, non-sublicensable, revocable license to run
+the Software, unmodified, solely for your own personal, non-commercial use, on devices
+that you personally own or control.
+
+You may make only those copies of the Software that are strictly necessary to install
+and run it as permitted above, and each such copy remains subject to this license.
+
+This is the only right granted. Every right not expressly granted in this section is
+reserved by the Licensor. No right is granted by implication, estoppel, or otherwise.
+
+3. INDIVIDUALS ONLY
+
+This license is available only to natural persons acting for themselves. No Entity may
+obtain, accept, or hold this license. You may not use the Software:
+
+  (a) on behalf of, for the benefit of, or under the direction of any Entity;
+  (b) in the course of any employment, contract, consultancy, or engagement with an
+      Entity, including against any system, environment, or data owned, operated, or
+      licensed by an Entity; or
+  (c) for any commercial purpose, including providing any product or service to
+      another person, whether or not for payment.
+
+Use of the Software by or for an Entity requires a separate written license signed by
+the Licensor.
+
+4. RESTRICTIONS
+
+Except as expressly permitted in section 2, you may not, in whole or in part, directly
+or indirectly:
+
+  (a) copy, reproduce, mirror, or store the Software;
+  (b) modify, adapt, translate, or create derivative works of the Software;
+  (c) distribute, publish, disclose, sublicense, sell, rent, lease, lend, host, or
+      otherwise make the Software available to any other person or Entity, including
+      as a service;
+  (d) reverse engineer, decompile, or disassemble any compiled part of the Software,
+      except to the extent applicable law expressly permits it despite this limitation;
+  (e) use the Software, its output, or any part of it to train, fine-tune, evaluate,
+      or improve any machine-learning or artificial-intelligence model;
+  (f) incorporate the Software, or any part of it, into any other software, product,
+      or service;
+  (g) circumvent any technical limitation of the Software; or
+  (h) remove, obscure, or alter this license or any copyright or proprietary notice.
+
+5. OWNERSHIP
+
+The Software is licensed, not sold. The Licensor retains all right, title, and interest
+in and to the Software, including all intellectual property rights. Any feedback you
+provide may be used by the Licensor without obligation to you.
+
+6. TERMINATION
+
+This license terminates automatically and without notice if you breach any of its
+terms. The Licensor may also revoke it at any time by notice. On termination you must
+stop all use of the Software and destroy every copy in your possession or control.
+Sections 1, 3, 4, 5, 6, 7, 8, and 9 survive termination.
+
+7. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE SOFTWARE SENDS DATA TO AN
+EXTERNAL API; YOU USE IT ENTIRELY AT YOUR OWN RISK.
+
+8. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES, OR FOR
+ANY LOSS OF DATA, PROFITS, OR BUSINESS, HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE, EVEN IF ADVISED OF
+THE POSSIBILITY OF SUCH DAMAGES.
+
+9. GENERAL
+
+If any provision of this license is held unenforceable, it shall be enforced to the
+maximum extent permissible and the remaining provisions shall remain in full effect.
+No waiver of any term is effective unless in writing and signed by the Licensor. This
+license is the entire agreement between you and the Licensor concerning the Software.
+
+TypeSafe and Jev are trademarks of their respective owners. zev is not affiliated
+with or endorsed by TypeSafe.
+
+Licensing requests, including for use by an Entity: Akash Upadhyay
+<akash86167@gmail.com>.
